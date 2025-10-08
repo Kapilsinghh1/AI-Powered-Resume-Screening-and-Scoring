@@ -42,4 +42,4 @@ Include screenshots here (e.g., `screenshots/`, or display via GitHub) to showca
    ```bash
    git clone https://github.com/sarthak0909a/AI-Powered-Resume-Screening-And-Scoring.git
    cd AI-Powered-Resume-Screening-And-Scoring
->>>>>>> fd36042 (updated)
+
